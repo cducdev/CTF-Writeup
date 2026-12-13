@@ -199,7 +199,7 @@ Bây giờ ta cần căn số lần lặp `devobass` sao cho sau khi replace, pa
 
 Payload này dài 114 bytes. Mỗi lần `devobass` bị thay thành `idontlikethis`, serialized string dài ra thêm 5 bytes. Nói cách khác, nếu ta đặt `devobass` lặp `n` lần trước payload, ta sẽ tạo được độ lệch `5 * n` bytes.
 
-Ta cần độ lệch này bằng đúng độ dài payload phía sau. Vì vậy độ dài payload phải là bội số của 5. 114 chưa chia hết cho 5, nên ta thêm 1 dấu cách ở cuối payload để thành 115 bytes; khi đó số lần lặp cần dùng là `115 / 5 = 23`.
+Ta cần độ lệch này bằng đúng độ dài payload phía sau. Vì vậy độ dài payload phải là bội số của 5. 114 chưa chia hết cho 5, nên ta thêm 1 dấu cách ở cuối payload để thành 115 bytes khi đó số lần lặp cần dùng là `115 / 5 = 23`.
 
 ```text
 payload length = 115
