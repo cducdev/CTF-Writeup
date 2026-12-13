@@ -1,4 +1,4 @@
-# Slopped Wishing Well
+# Yuuka's suspicion
 
 | Competition | WannaGame Freshman 2026 |
 | ----------- | ----------------------- |
