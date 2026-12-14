@@ -9,6 +9,8 @@
 Cơ bản bài này là tìm cách bypass SSRF filter và dùng gopher protocol để tương tác với redis service.
 
 ```python
+BLOCKED = ("localhost", "0.0.0.0", "::1", "127.", "0177.", "0x7f", "::ffff:", "0:0:0:0:0:0:0:1", "2130706433", "017700000001")
+
 def is_blocked(url):
     host = urlparse(url).hostname
     if not host:
